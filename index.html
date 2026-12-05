@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Time Off | HR Dashboard</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">H</span>Harmonia</div>
+    <div class="workspace">Workspace</div>
+    <nav class="nav">
+      <a href="#">Dashboard</a><a href="#">My Profile</a><a href="#">My Team</a>
+      <div class="section">People</div><a href="#">Employee Directory</a><a href="#">Attendance</a><a class="active" href="index.html">Time Off</a><a href="calendar.html">Calendar View</a><a href="#">Timesheets</a>
+      <div class="section">Management</div><a href="#">Reports</a><a href="#">Settings</a>
+    </nav>
+    <div class="sidebar-bottom">Help centre<br><br>Signed in as <strong>Alex Morgan</strong></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="crumb">▣ &nbsp; Time Off</div><div class="top-actions"><span>⌕</span><span>◉</span><span>☼</span><span class="avatar">AM</span></div></header>
+    <div class="page-heading"><div><h1>Time Off</h1><div class="sub">Manage employee leave requests and balances</div></div><button class="btn">＋ New request</button></div>
+    <section class="stats">
+      <div class="stat"><div class="stat-label">Total requests</div><div class="stat-value">24</div><div class="stat-note">↑ 8% from last month</div></div>
+      <div class="stat"><div class="stat-label">Pending approval</div><div class="stat-value">06</div><div class="stat-note">Needs your attention</div></div>
+      <div class="stat"><div class="stat-label">Approved this month</div><div class="stat-value">18</div><div class="stat-note">↑ 12% from last month</div></div>
+      <div class="stat"><div class="stat-label">Employees off today</div><div class="stat-value">04</div><div class="stat-note">Across all departments</div></div>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div class="panel-title">Time Off Requests</div><button class="btn secondary small">Export ↓</button></div>
+      <div class="filters"><input class="field search" placeholder="⌕  Search employee or department"><select class="field"><option>All departments</option><option>Engineering</option><option>Marketing</option></select><select class="field"><option>All leave types</option><option>Annual leave</option><option>Sick leave</option></select><select class="field"><option>All statuses</option><option>Pending</option><option>Approved</option></select></div>
+      <div class="table-wrap"><table><thead><tr><th>Employee</th><th>Leave type</th><th>Duration</th><th>Days</th><th>Submitted</th><th>Status</th><th>Actions</th></tr></thead>
+      <tbody>
+      <tr><td><div class="person"><span class="person-icon">JD</span><span><strong>James Davidson</strong><small>Engineering</small></span></div></td><td>Annual leave</td><td>Nov 20 – Nov 24, 2026</td><td>5 days</td><td>Nov 10, 2026</td><td><span class="status pending">Pending</span></td><td><div class="actions"><button class="icon-btn ok">✓</button><button class="icon-btn no">✕</button></div></td></tr>
+      <tr><td><div class="person"><span class="person-icon">SC</span><span><strong>Sarah Chen</strong><small>Product</small></span></div></td><td>Sick leave</td><td>Nov 18 – Nov 19, 2026</td><td>2 days</td><td>Nov 17, 2026</td><td><span class="status approved">Approved</span></td><td>—</td></tr>
+      <tr><td><div class="person"><span class="person-icon">MO</span><span><strong>Michael Osei</strong><small>Design</small></span></div></td><td>Annual leave</td><td>Nov 25 – Nov 27, 2026</td><td>3 days</td><td>Nov 12, 2026</td><td><span class="status pending">Pending</span></td><td><div class="actions"><button class="icon-btn ok">✓</button><button class="icon-btn no">✕</button></div></td></tr>
+      <tr><td><div class="person"><span class="person-icon">AP</span><span><strong>Amara Patel</strong><small>Marketing</small></span></div></td><td>Personal leave</td><td>Dec 02 – Dec 02, 2026</td><td>1 day</td><td>Nov 14, 2026</td><td><span class="status approved">Approved</span></td><td>—</td></tr>
+      <tr><td><div class="person"><span class="person-icon">EB</span><span><strong>Emily Brown</strong><small>Human Resources</small></span></div></td><td>Annual leave</td><td>Dec 07 – Dec 11, 2026</td><td>5 days</td><td>Nov 15, 2026</td><td><span class="status rejected">Declined</span></td><td>—</td></tr>
+      <tr><td><div class="person"><span class="person-icon">TN</span><span><strong>Tunde Nelson</strong><small>Finance</small></span></div></td><td>Annual leave</td><td>Dec 14 – Dec 18, 2026</td><td>5 days</td><td>Nov 16, 2026</td><td><span class="status pending">Pending</span></td><td><div class="actions"><button class="icon-btn ok">✓</button><button class="icon-btn no">✕</button></div></td></tr>
+      </tbody></table></div>
+    </section>
+    <div class="lower-grid">
+      <section class="panel"><div class="panel-head"><div class="panel-title">Upcoming time off</div><a class="sub" href="calendar.html">View calendar →</a></div><div class="activity"><div class="activity-row"><span>Sarah Chen · Sick leave</span><small>Nov 18 – 19</small></div><div class="activity-row"><span>James Davidson · Annual leave</span><small>Nov 20 – 24</small></div><div class="activity-row"><span>Michael Osei · Annual leave</span><small>Nov 25 – 27</small></div></div></section>
+      <section class="panel"><div class="panel-head"><div class="panel-title">Leave balance overview</div><span class="sub">Current year</span></div><div class="activity"><div class="activity-row"><span>Annual leave allowance</span><strong>20 days</strong></div><div class="activity-row"><span>Used</span><strong>08 days</strong></div><div class="activity-row"><span>Remaining</span><strong style="color:#65dda9">12 days</strong></div></div></section>
+    </div>
+  </main>
+</div>
+</body></html>

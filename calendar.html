@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Time Off Calendar | HR Dashboard</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">H</span>Harmonia</div><div class="workspace">Workspace</div>
+    <nav class="nav"><a href="#">Dashboard</a><a href="#">My Profile</a><a href="#">My Team</a><div class="section">People</div><a href="#">Employee Directory</a><a href="#">Attendance</a><a href="index.html">Time Off</a><a class="active" href="calendar.html">Calendar View</a><a href="#">Timesheets</a><div class="section">Management</div><a href="#">Reports</a><a href="#">Settings</a></nav>
+    <div class="sidebar-bottom">Help centre<br><br>Signed in as <strong>Alex Morgan</strong></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="crumb">▣ &nbsp; Time Off / Calendar View</div><div class="top-actions"><span>⌕</span><span>◉</span><span>☼</span><span class="avatar">AM</span></div></header>
+    <div class="page-heading"><div><h1>Time Off Calendar</h1><div class="sub">View team leave schedules and availability</div></div><button class="btn">＋ New request</button></div>
+    <section class="stats">
+      <div class="stat"><div class="stat-label">People off this month</div><div class="stat-value">12</div><div class="stat-note">Across all teams</div></div>
+      <div class="stat"><div class="stat-label">Pending requests</div><div class="stat-value">06</div><div class="stat-note">Awaiting approval</div></div>
+      <div class="stat"><div class="stat-label">Upcoming this week</div><div class="stat-value">04</div><div class="stat-note">Starting soon</div></div>
+      <div class="stat"><div class="stat-label">Available today</div><div class="stat-value">38</div><div class="stat-note">Out of 42 employees</div></div>
+    </section>
+    <section class="panel"><div class="panel-head"><div class="panel-title">Team calendar</div><div class="calendar-toolbar"><button class="btn secondary small">Today</button><button class="icon-btn">‹</button><span class="month-label">November 2026</span><button class="icon-btn">›</button><select class="field"><option>Month view</option><option>Week view</option></select></div></div>
+      <div class="filters"><select class="field"><option>All departments</option><option>Engineering</option><option>Marketing</option></select><select class="field"><option>All leave types</option><option>Annual leave</option><option>Sick leave</option></select><div class="legend" style="align-items:center;margin-left:auto"><span><i class="dot"></i>Annual leave</span><span><i class="dot blue"></i>Sick leave</span><span><i class="dot yellow"></i>Personal leave</span></div></div>
+      <div class="calendar-shell"><div class="calendar-grid">
+        <div class="day-name">Sun</div><div class="day-name">Mon</div><div class="day-name">Tue</div><div class="day-name">Wed</div><div class="day-name">Thu</div><div class="day-name">Fri</div><div class="day-name">Sat</div>
+        <div class="day muted"><div class="day-number">26</div></div><div class="day muted"><div class="day-number">27</div></div><div class="day muted"><div class="day-number">28</div></div><div class="day muted"><div class="day-number">29</div></div><div class="day muted"><div class="day-number">30</div></div><div class="day muted"><div class="day-number">31</div></div><div class="day"><div class="day-number">1</div></div>
+        <div class="day"><div class="day-number">2</div></div><div class="day"><div class="day-number">3</div></div><div class="day"><div class="day-number">4</div></div><div class="day"><div class="day-number">5</div></div><div class="day"><div class="day-number">6</div></div><div class="day"><div class="day-number">7</div></div><div class="day"><div class="day-number">8</div></div>
+        <div class="day"><div class="day-number">9</div></div><div class="day"><div class="day-number">10</div></div><div class="day"><div class="day-number">11</div></div><div class="day"><div class="day-number">12</div></div><div class="day"><div class="day-number">13</div></div><div class="day"><div class="day-number">14</div></div><div class="day"><div class="day-number">15</div></div>
+        <div class="day"><div class="day-number">16</div></div><div class="day"><div class="day-number">17</div></div><div class="day"><div class="day-number">18</div><div class="event blue">Sarah Chen · Sick leave</div></div><div class="day"><div class="day-number">19</div><div class="event blue">Sarah Chen · Sick leave</div></div><div class="day"><div class="day-number">20</div><div class="event">James Davidson · Annual</div></div><div class="day"><div class="day-number">21</div><div class="event">James Davidson · Annual</div></div><div class="day"><div class="day-number">22</div><div class="event">James Davidson · Annual</div></div>
+        <div class="day"><div class="day-number">23</div><div class="event">James Davidson · Annual</div></div><div class="day"><div class="day-number">24</div><div class="event">James Davidson · Annual</div></div><div class="day"><div class="day-number">25</div><div class="event">Michael Osei · Annual</div></div><div class="day"><div class="day-number">26</div><div class="event">Michael Osei · Annual</div></div><div class="day"><div class="day-number">27</div><div class="event">Michael Osei · Annual</div></div><div class="day"><div class="day-number">28</div></div><div class="day"><div class="day-number">29</div></div>
+        <div class="day"><div class="day-number">30</div></div><div class="day muted"><div class="day-number">1</div><div class="event yellow">Amara Patel · Personal</div></div><div class="day muted"><div class="day-number">2</div></div><div class="day muted"><div class="day-number">3</div></div><div class="day muted"><div class="day-number">4</div></div><div class="day muted"><div class="day-number">5</div></div><div class="day muted"><div class="day-number">6</div></div>
+      </div></div>
+    </section>
+    <section class="panel"><div class="panel-head"><div class="panel-title">Upcoming leave</div><a class="sub" href="index.html">View requests →</a></div><div class="activity"><div class="activity-row"><span>Sarah Chen · Sick leave</span><small>Nov 18–19 · Product</small></div><div class="activity-row"><span>James Davidson · Annual leave</span><small>Nov 20–24 · Engineering</small></div><div class="activity-row"><span>Michael Osei · Annual leave</span><small>Nov 25–27 · Design</small></div></div></section>
+  </main>
+</div>
+</body></html>
